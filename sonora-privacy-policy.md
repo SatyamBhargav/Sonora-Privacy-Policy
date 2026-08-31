@@ -5,7 +5,7 @@
 
 ## Overview
 
-Sonora is an audio player app developed by **[DEVELOPER / COMPANY NAME]** ("we," "us," or "our"). This policy explains how Sonora handles information.
+Sonora is an audio player app developed by **Bhargav** ("we," "us," or "our"). This policy explains how Sonora handles information.
 
 The short version: **Sonora does not collect, store, transmit, or share any personal information.** Everything the app does happens locally on your device. We have no servers, no accounts, and no way to see what you listen to.
 
