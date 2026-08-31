@@ -1,7 +1,7 @@
 # Privacy Policy for Sonora
 
 **Effective date:** August 24, 2026
-**Last updated:** August 24, 2026
+**Last updated:** August 30, 2026
 
 ## Overview
 
@@ -76,5 +76,4 @@ If Sonora ever changes in a way that affects this policy — for example, if a f
 
 If you have questions about this privacy policy or how Sonora handles data, contact us at:
 
-**[CONTACT EMAIL]**
-**[WEBSITE, IF ANY]**
+**satyambhargav17@gmail.com**
